@@ -1,0 +1,1 @@
+# Recommended-Application-Policies-for-Microsoft-Entra-Apps
